@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Personal portfolio of Aniruddha Bongale — First Year Computer Science (AI &amp; ML) student at Newton School of Technology, Pune, exploring Bioinformatics." />
-  <title>Aniruddha Bongale — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Aniruddha Bongale — First Year Computer Science (AI &amp; ML) student at Newton School of Technology, Pune, exploring Bioinformatics with an aesthetic inspired by Natsume's Book of Friends." />
+  <title>Aniruddha Bongale — Portfolio &middot; 友人帳</title>
 
-  <!-- Google Fonts: Readable serif for headings + clean sans-serif for body -->
+  <!-- Google Fonts: Lora (Classic Serif), Plus Jakarta Sans (Clean Modern), and Noto Serif JP for delicate Japanese calligraphy -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+JP:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -17,19 +17,37 @@
   <!-- Skip link for keyboard accessibility -->
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Subtle drifting leaf motes in background (purely decorative) -->
+  <!-- =========================================================
+       Ambient Floating Spirits & Paper Slips (Natsume Atmosphere)
+       ========================================================= -->
   <div class="ambient-leaves" aria-hidden="true">
+    <!-- Floating Leaf 1 -->
     <svg class="ambient-leaf leaf-1" viewBox="0 0 32 32" fill="none">
       <path d="M26 6C16 6 8 13 7 25C19 24 26 16 26 6Z" fill="currentColor" opacity="0.22" />
       <path d="M7 25C12 19 18 13 26 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.35" />
     </svg>
+    <!-- Floating Leaf 2 -->
     <svg class="ambient-leaf leaf-2" viewBox="0 0 32 32" fill="none">
       <path d="M25 7C15 8 8 15 8 26C19 25 26 17 25 7Z" fill="currentColor" opacity="0.16" />
       <path d="M8 26C13 20 18 14 25 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.28" />
     </svg>
+    <!-- Floating Bamboo Leaf 3 -->
     <svg class="ambient-leaf leaf-3" viewBox="0 0 32 32" fill="none">
-      <path d="M24 8C15 9 9 15 9 25C18 24 25 17 24 8Z" fill="currentColor" opacity="0.18" />
+      <path d="M27 5C14 10 7 20 6 27C14 23 23 15 27 5Z" fill="currentColor" opacity="0.2" />
+      <path d="M6 27C13 20 20 12 27 5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity="0.32" />
     </svg>
+    <!-- Floating Washi Paper Slip (Returning Name motif) -->
+    <div class="ambient-slip slip-1">
+      <span class="slip-text">友</span>
+    </div>
+    <!-- Floating Washi Paper Slip 2 -->
+    <div class="ambient-slip slip-2">
+      <span class="slip-text">風</span>
+    </div>
+    <!-- Subtle spirit light motes (Hitodama / fireflies) -->
+    <div class="ambient-mote mote-1"></div>
+    <div class="ambient-mote mote-2"></div>
+    <div class="ambient-mote mote-3"></div>
   </div>
 
   <!-- =========================================================
@@ -39,12 +57,18 @@
     <nav class="nav-container" aria-label="Primary navigation">
       <a href="#top" class="brand" aria-label="Aniruddha Bongale Home">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
-            <path d="M19 5C11.5 5 6 10 5 19C14 18 19 12.5 19 5Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-            <path d="M5 19C9.5 14 14 9.5 19 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+          <!-- Book of Friends stitched ledger icon -->
+          <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
+            <rect x="4" y="3" width="16" height="18" rx="2.5" fill="#FAF6EE" stroke="currentColor" stroke-width="1.4" />
+            <line x1="8" y1="3" x2="8" y2="21" stroke="#BD5338" stroke-width="1.3" stroke-dasharray="2 1.5" />
+            <path d="M12 7H17M12 11H16M12 15H15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.75" />
+            <circle cx="15.5" cy="15.5" r="1.6" fill="#BD5338" />
           </svg>
         </span>
-        <span class="brand-name">Aniruddha Bongale</span>
+        <div class="brand-text">
+          <span class="brand-name">Aniruddha Bongale</span>
+          <span class="brand-seal" title="Yuujinchou — Book of Friends">友人帳</span>
+        </div>
       </a>
 
       <button
@@ -60,89 +84,238 @@
       </button>
 
       <ul class="nav-links" id="primary-menu">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#open-source">Open Source</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education-achievements">Education &amp; Achievements</a></li>
-        <li><a href="#contact" class="nav-cta">Contact</a></li>
+        <li><a href="#about"><span class="nav-kanji">壱</span> About</a></li>
+        <li><a href="#skills"><span class="nav-kanji">弐</span> Skills</a></li>
+        <li><a href="#open-source"><span class="nav-kanji">参</span> Open Source</a></li>
+        <li><a href="#projects"><span class="nav-kanji">四</span> Projects</a></li>
+        <li><a href="#education-achievements"><span class="nav-kanji">五</span> Education</a></li>
+        <li><a href="#contact" class="nav-cta"><span class="nav-kanji">六</span> Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main-content">
     <!-- =========================================================
-         Hero Section
+         Hero Section (Natsume Forest Glade Scene)
          ========================================================= -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-inner">
         <div class="hero-content reveal">
-          <p class="hero-eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            Computer Science (AI &amp; ML) &middot; Class of 2030
-          </p>
+          <div class="hero-eyebrow">
+            <span class="eyebrow-seal" aria-hidden="true">友人帳</span>
+            <span class="eyebrow-text">Computer Science (AI &amp; ML) &middot; Class of 2030</span>
+          </div>
+
           <h1 id="hero-title" class="hero-title">
-            Hello, I&rsquo;m Aniruddha Bongale.
+            Hello, I&rsquo;m <span class="name-highlight">Aniruddha Bongale</span>.
           </h1>
+
           <p class="hero-subtitle">
-            First-year Engineering student at Newton School of Technology, Pune,
-            learning the foundations of Computer Science, AI &amp; ML, and
-            exploring Bioinformatics.
+            First-year Engineering student at <strong>Newton School of Technology, Pune</strong>.
+            Grounded in programming, AI &amp; ML, and quietly exploring the intricate language
+            of biological systems through <strong>Bioinformatics</strong> &mdash; recording knowledge
+            like names inscribed with care.
           </p>
+
+          <!-- Natsume Yuujinchou Philosophy Quote Pill -->
+          <div class="natsume-quote-pill" aria-label="Theme Quote">
+            <span class="quote-symbol" aria-hidden="true">「</span>
+            <span class="quote-japanese">大切な日々を、静かに紡ぐ</span>
+            <span class="quote-symbol" aria-hidden="true">」</span>
+            <span class="quote-sep" aria-hidden="true">&mdash;</span>
+            <span class="quote-english">Cherishing every quiet encounter, idea, and line of code.</span>
+          </div>
+
           <div class="hero-actions">
-            <a href="#about" class="btn btn-primary">About Me</a>
+            <a href="#about" class="btn btn-primary">
+              <span>Read Chronicle</span>
+              <svg viewBox="0 0 16 16" fill="none" width="14" height="14" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
             <a href="#contact" class="btn btn-secondary">Get in Touch</a>
           </div>
         </div>
 
-        <!-- Subtle botanical & forest glade emblem (inspired by peaceful woodland scenery) -->
-        <div class="hero-illustration reveal" aria-hidden="true">
+        <!-- =========================================================
+             Hero Illustration: Natsume's Peaceful Countryside Glade
+             Featuring: The Book of Friends, Sleeping Nyanko-sensei,
+             veranda porch, tea, floating name slips, and misty mountains.
+             ========================================================= -->
+        <div class="hero-illustration reveal" aria-label="Illustration: Nyanko-sensei sleeping peacefully beside the Book of Friends in a misty forest glade">
           <div class="glade-frame">
-            <svg class="glade-svg" viewBox="0 0 360 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <!-- Soft sunlit sky circle -->
-              <circle cx="180" cy="145" r="118" fill="#EFE9DC" />
-              <circle cx="222" cy="96" r="28" fill="#FAF5E8" />
+            <svg class="glade-svg" viewBox="0 0 380 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="skyGrad" x1="190" y1="20" x2="190" y2="280" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FAF4E8" />
+                  <stop offset="55%" stop-color="#F2EBDC" />
+                  <stop offset="100%" stop-color="#E5ECE1" />
+                </linearGradient>
+                <linearGradient id="hillGrad1" x1="190" y1="160" x2="190" y2="250" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#D0DECB" />
+                  <stop offset="100%" stop-color="#B8CBB3" />
+                </linearGradient>
+                <linearGradient id="hillGrad2" x1="190" y1="190" x2="190" y2="280" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#94AC8F" />
+                  <stop offset="100%" stop-color="#728D6E" />
+                </linearGradient>
+                <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="3" result="blur" />
+                  <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                </filter>
+              </defs>
 
-              <!-- Distant misty forest hills -->
-              <path d="M52 204C94 176 138 178 182 194C222 208 266 176 312 196L312 252L52 252Z" fill="#CEDBC9" />
-              <path d="M46 220C104 196 154 206 208 218C254 228 286 208 318 216L318 264L46 264Z" fill="#A9BFA2" />
-              <path d="M42 238C112 222 174 234 238 232C276 230 300 226 320 232L320 278L42 278Z" fill="#7D9878" />
+              <!-- Sunlit circular horizon canvas -->
+              <circle cx="190" cy="155" r="132" fill="url(#skyGrad)" />
+              <circle cx="248" cy="85" r="32" fill="#FFFDF8" opacity="0.85" filter="url(#softGlow)" />
 
-              <!-- Gentle tree trunks & canopy silhouettes -->
-              <g opacity="0.85">
-                <path d="M108 236V160" stroke="#6E5D4B" stroke-width="4" stroke-linecap="round" />
-                <ellipse cx="108" cy="146" rx="24" ry="30" fill="#6D8868" />
-                <ellipse cx="94" cy="158" rx="16" ry="20" fill="#829D7C" />
+              <!-- Distant misty mountains of Kumamoto -->
+              <path d="M58 206C102 174 154 184 200 198C244 212 284 178 322 196V280H58V206Z" fill="url(#hillGrad1)" opacity="0.85" />
+              <path d="M58 226C116 200 172 216 226 226C274 234 298 212 322 222V280H58V226Z" fill="url(#hillGrad2)" opacity="0.95" />
 
-                <path d="M254 236V170" stroke="#6E5D4B" stroke-width="3.5" stroke-linecap="round" />
-                <ellipse cx="254" cy="156" rx="21" ry="26" fill="#6D8868" />
-                <ellipse cx="268" cy="166" rx="14" ry="18" fill="#829D7C" />
+              <!-- Distant shrine Torii gate silhouetted in the cedar trees -->
+              <g opacity="0.45" transform="translate(78, 168)">
+                <line x1="2" y1="4" x2="22" y2="2" stroke="#BD5338" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="4" y1="8" x2="20" y2="6" stroke="#BD5338" stroke-width="1.6" />
+                <line x1="6" y1="4" x2="6" y2="24" stroke="#BD5338" stroke-width="1.8" />
+                <line x1="18" y1="3" x2="18" y2="23" stroke="#BD5338" stroke-width="1.8" />
               </g>
 
-              <!-- Delicate overhanging branch with leaves -->
-              <path d="M54 96C98 106 138 102 174 84" stroke="#7A6855" stroke-width="2.2" stroke-linecap="round" />
-              <path d="M92 100C88 86 98 76 110 78C108 90 102 98 92 100Z" fill="#7C9879" />
-              <path d="M126 98C128 84 140 78 150 84C144 94 136 99 126 98Z" fill="#5F7A61" />
-              <path d="M158 90C164 78 175 76 184 82C176 90 168 93 158 90Z" fill="#92AC8D" />
+              <!-- Cedar & pine trees silhouette in the glade -->
+              <g opacity="0.75">
+                <path d="M120 236V148" stroke="#5E4F3E" stroke-width="4.5" stroke-linecap="round" />
+                <polygon points="120,118 102,154 138,154" fill="#587357" />
+                <polygon points="120,138 96,176 144,176" fill="#678366" />
+                <polygon points="120,158 92,200 148,200" fill="#4B634A" />
 
-              <!-- Subtle open notebook / journal motif resting in nature -->
-              <g transform="translate(132, 206)">
-                <rect x="0" y="6" width="96" height="58" rx="6" fill="#FAF6EC" stroke="#B7A992" stroke-width="1.5" />
-                <line x1="48" y1="8" x2="48" y2="62" stroke="#D8CEBA" stroke-width="1.5" />
-                <line x1="12" y1="22" x2="38" y2="22" stroke="#C6B9A3" stroke-width="1.5" stroke-linecap="round" />
-                <line x1="12" y1="32" x2="34" y2="32" stroke="#C6B9A3" stroke-width="1.5" stroke-linecap="round" />
-                <line x1="12" y1="42" x2="36" y2="42" stroke="#C6B9A3" stroke-width="1.5" stroke-linecap="round" />
-                <line x1="58" y1="22" x2="84" y2="22" stroke="#C6B9A3" stroke-width="1.5" stroke-linecap="round" />
-                <line x1="58" y1="32" x2="78" y2="32" stroke="#C6B9A3" stroke-width="1.5" stroke-linecap="round" />
-                <!-- Small red seal accent on corner -->
-                <rect x="74" y="42" width="10" height="10" rx="2" fill="#B66852" opacity="0.82" />
+                <path d="M292 236V162" stroke="#5E4F3E" stroke-width="3.8" stroke-linecap="round" />
+                <polygon points="292,136 278,166 306,166" fill="#587357" />
+                <polygon points="292,152 272,184 312,184" fill="#678366" />
+                <polygon points="292,170 268,206 316,206" fill="#4B634A" />
+              </g>
+
+              <!-- Delicate overhanging bamboo / willow branch with leaves -->
+              <path d="M60 84C108 96 158 92 208 72" stroke="#685744" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M104 88C98 72 110 60 124 64C120 78 114 86 104 88Z" fill="#6D886A" />
+              <path d="M140 84C144 68 158 60 170 66C164 78 154 84 140 84Z" fill="#546E52" />
+              <path d="M178 74C186 60 198 58 208 66C198 76 190 78 178 74Z" fill="#88A385" />
+              <path d="M216 68C228 54 242 56 248 68C236 74 226 74 216 68Z" fill="#6D886A" />
+
+              <!-- Traditional Japanese wooden veranda porch (Engawa) platform -->
+              <g transform="translate(68, 232)">
+                <!-- Wooden floorboards -->
+                <rect x="0" y="8" width="244" height="42" rx="4" fill="#D3C3A8" stroke="#9E8D74" stroke-width="1.6" />
+                <line x1="0" y1="18" x2="244" y2="18" stroke="#B8A78C" stroke-width="1.2" />
+                <line x1="0" y1="28" x2="244" y2="28" stroke="#B8A78C" stroke-width="1.2" />
+                <line x1="0" y1="38" x2="244" y2="38" stroke="#B8A78C" stroke-width="1.2" />
+                <!-- Veranda pillar support -->
+                <rect x="18" y="4" width="8" height="46" rx="2" fill="#A89478" />
+                <rect x="218" y="4" width="8" height="46" rx="2" fill="#A89478" />
+              </g>
+
+              <!-- =========================================================
+                   The Book of Friends (友人帳) Resting on the Engawa
+                   ========================================================= -->
+              <g transform="translate(92, 222)">
+                <!-- Shadow beneath book -->
+                <ellipse cx="44" cy="38" rx="42" ry="7" fill="#756754" opacity="0.32" />
+                <!-- Book back cover (indigo washi cloth) -->
+                <rect x="0" y="4" width="86" height="34" rx="4" fill="#3D5347" stroke="#2D3E35" stroke-width="1.4" />
+                <!-- Cream Washi Paper Pages -->
+                <rect x="4" y="6" width="78" height="30" rx="3" fill="#FCFAF2" stroke="#DCD3BE" stroke-width="1" />
+                <line x1="42" y1="6" x2="42" y2="36" stroke="#D0C6AF" stroke-width="1.2" />
+                <!-- Delicate Kanji brush stroke lines in ledger -->
+                <line x1="12" y1="14" x2="34" y2="14" stroke="#7A6F5D" stroke-width="1.4" stroke-linecap="round" />
+                <line x1="12" y1="20" x2="30" y2="20" stroke="#7A6F5D" stroke-width="1.4" stroke-linecap="round" />
+                <line x1="12" y1="26" x2="32" y2="26" stroke="#7A6F5D" stroke-width="1.4" stroke-linecap="round" />
+                <line x1="50" y1="14" x2="72" y2="14" stroke="#7A6F5D" stroke-width="1.4" stroke-linecap="round" />
+                <line x1="50" y1="20" x2="68" y2="20" stroke="#7A6F5D" stroke-width="1.4" stroke-linecap="round" />
+                <!-- Cinnabar Red Hanko Seal (印) on the page -->
+                <rect x="66" y="24" width="8" height="8" rx="1.5" fill="#BD5338" />
+                <!-- Traditional four-hole thread binding cord -->
+                <circle cx="2" cy="11" r="1.5" fill="#BD5338" />
+                <circle cx="2" cy="19" r="1.5" fill="#BD5338" />
+                <circle cx="2" cy="27" r="1.5" fill="#BD5338" />
+              </g>
+
+              <!-- Floating glowing Name-Slips drifting from the Book into the air -->
+              <g transform="translate(132, 168)" opacity="0.88">
+                <!-- Name slip 1 -->
+                <g transform="rotate(-18)">
+                  <rect x="0" y="0" width="16" height="28" rx="2" fill="#FCFAF2" stroke="#E2D9C4" stroke-width="1" filter="url(#softGlow)" />
+                  <line x1="8" y1="5" x2="8" y2="23" stroke="#8C7F6C" stroke-width="1.4" stroke-dasharray="3 2" />
+                </g>
+                <!-- Name slip 2 -->
+                <g transform="translate(24, -28) rotate(14)">
+                  <rect x="0" y="0" width="13" height="22" rx="2" fill="#FAF5E8" stroke="#E2D9C4" stroke-width="0.9" />
+                  <line x1="6.5" y1="4" x2="6.5" y2="18" stroke="#8C7F6C" stroke-width="1.2" stroke-dasharray="2 2" />
+                </g>
+                <!-- Sparkle motes around the returning name -->
+                <circle cx="8" cy="-8" r="2" fill="#FFF2B2" />
+                <circle cx="36" cy="-12" r="1.5" fill="#FFF2B2" />
+                <circle cx="18" cy="-38" r="2" fill="#D3EAD2" />
+              </g>
+
+              <!-- =========================================================
+                   Nyanko-Sensei (Madara) Snoozing Peacefully on the Porch
+                   Round lucky calico cat with cheek markings & bell
+                   ========================================================= -->
+              <g transform="translate(194, 214)">
+                <!-- Nyanko shadow -->
+                <ellipse cx="48" cy="46" rx="44" ry="10" fill="#756754" opacity="0.3" />
+
+                <!-- Nyanko chubby round body (cream white) -->
+                <ellipse cx="48" cy="30" rx="38" ry="24" fill="#FCFAF5" stroke="#E2DAC9" stroke-width="1.2" />
+
+                <!-- Calico back & head patch: Orange (#E27D40) and Charcoal Gray (#525458) -->
+                <path d="M38 12C46 10 58 14 62 20C54 22 44 20 38 12Z" fill="#525458" />
+                <path d="M58 16C68 18 78 24 82 32C76 34 66 30 58 16Z" fill="#D97736" />
+                <ellipse cx="40" cy="22" rx="14" ry="8" fill="#D97736" opacity="0.9" />
+
+                <!-- Cute round tail curled up -->
+                <path d="M84 34C88 34 94 30 92 24C90 20 86 24 82 28" stroke="#D97736" stroke-width="4.5" stroke-linecap="round" fill="none" />
+
+                <!-- Nyanko-Sensei's Head -->
+                <ellipse cx="26" cy="28" rx="20" ry="17" fill="#FCFAF5" stroke="#E2DAC9" stroke-width="1.1" />
+
+                <!-- Ears with pink/red inner color -->
+                <!-- Left ear -->
+                <polygon points="12,18 8,8 20,13" fill="#FCFAF5" stroke="#E2DAC9" stroke-width="1" />
+                <polygon points="12,16 10,10 18,13" fill="#F0A697" />
+                <!-- Right ear -->
+                <polygon points="32,14 42,8 38,19" fill="#525458" />
+                <polygon points="33,14 39,10 37,17" fill="#F0A697" />
+
+                <!-- Nyanko-Sensei's iconic red cheek markings (swirls) -->
+                <path d="M12 28C14 26 18 28 16 32" stroke="#BD5338" stroke-width="1.8" stroke-linecap="round" fill="none" />
+                <path d="M14 34C16 33 19 34 18 36" stroke="#BD5338" stroke-width="1.4" stroke-linecap="round" fill="none" />
+
+                <!-- Peaceful sleeping eyes (curved lines) -->
+                <path d="M16 23C19 25 22 24 23 23" stroke="#48443D" stroke-width="1.6" stroke-linecap="round" fill="none" />
+                <path d="M26 23C27 25 30 25 32 23" stroke="#48443D" stroke-width="1.6" stroke-linecap="round" fill="none" />
+                <!-- Tiny cute nose -->
+                <ellipse cx="24" cy="26" rx="1.2" ry="0.9" fill="#BD5338" />
+
+                <!-- Red Collar with Gold Bell (鈴) -->
+                <path d="M22 36C26 38 34 38 38 35" stroke="#BD5338" stroke-width="2.6" stroke-linecap="round" />
+                <circle cx="30" cy="38" r="3.2" fill="#E6B84F" stroke="#9A7B31" stroke-width="0.8" />
+                <circle cx="30" cy="39" r="0.8" fill="#755E22" />
+
+                <!-- Little teacup (Yunomi) & Dango plate beside Nyanko-Sensei -->
+                <g transform="translate(86, 18)">
+                  <!-- Yunomi cup -->
+                  <rect x="0" y="6" width="12" height="15" rx="2" fill="#FAF6ED" stroke="#9E8F7A" stroke-width="1" />
+                  <ellipse cx="6" cy="6" rx="6" ry="2" fill="#7C9879" />
+                  <!-- Steam curl from green tea -->
+                  <path d="M6 3C5 1 7 -1 6 -3" stroke="#E2DAC9" stroke-width="1" stroke-linecap="round" fill="none" />
+                </g>
               </g>
             </svg>
           </div>
         </div>
       </div>
 
-      <!-- Layered forest horizon divider -->
+      <!-- Layered forest horizon divider with soft organic ripples -->
       <div class="forest-divider" aria-hidden="true">
         <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
           <path d="M0,48 C240,84 480,14 720,46 C960,78 1200,22 1440,52 L1440,90 L0,90 Z" fill="#EFE9DC" fill-opacity="0.55" />
@@ -152,51 +325,62 @@
     </section>
 
     <!-- =========================================================
-         1. About Me Section
+         1. About Me Section (壱 · Introduction)
          ========================================================= -->
     <section id="about" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">01 &middot; Introduction</span>
+          <div class="section-badge">
+            <span class="kanji-seal">壱</span>
+            <span class="section-kicker">Section 01 &middot; Introduction</span>
+          </div>
           <h2 class="section-title">About Me</h2>
+          <p class="section-caption">A quiet student of algorithms, nature, and living code.</p>
         </div>
 
         <div class="about-grid">
           <div class="card about-story reveal">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <p>
-              I am <strong>Aniruddha Bongale</strong>, a First Year Engineering
-              student pursuing Computer Science (AI &amp; ML) at
-              <strong>Newton School of Technology, Pune</strong>, with an
-              expected graduation in <strong>2030</strong>.
+              I am <strong>Aniruddha Bongale</strong>, a First Year Engineering student pursuing
+              <strong>Computer Science (AI &amp; ML)</strong> at <strong>Newton School of Technology, Pune</strong>,
+              with an expected graduation in <strong>2030</strong>.
             </p>
             <p>
-              I am currently building a strong foundation in programming and
-              artificial intelligence while exploring and learning about
-              <strong>Bioinformatics</strong> &mdash; looking forward to how
-              computational methods can help study biological systems.
+              Just as Takashi Natsume patiently listens to the quiet tales of the spirits and returns their names,
+              I look at <strong>Bioinformatics</strong> as the art of listening to biology &mdash; understanding
+              how computational methods, machine learning, and data structures can illuminate the natural world.
             </p>
+
+            <div class="about-quote-box">
+              <span class="hanko-seal" aria-hidden="true">友</span>
+              <p>
+                &ldquo;Every quiet curiosity, small algorithm, and living system has a name worth knowing.&rdquo;
+              </p>
+            </div>
           </div>
 
           <dl class="card about-facts reveal">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <div class="fact-item">
-              <dt>Name</dt>
+              <dt><span class="fact-kanji">氏名</span> Name</dt>
               <dd>Aniruddha Bongale</dd>
             </div>
             <div class="fact-item">
-              <dt>Program</dt>
+              <dt><span class="fact-kanji">専攻</span> Program</dt>
               <dd>First Year Engineering &mdash; Computer Science (AI &amp; ML)</dd>
             </div>
             <div class="fact-item">
-              <dt>College</dt>
+              <dt><span class="fact-kanji">学舎</span> College</dt>
               <dd>Newton School of Technology, Pune</dd>
             </div>
             <div class="fact-item">
-              <dt>Expected Graduation</dt>
+              <dt><span class="fact-kanji">年次</span> Expected Graduation</dt>
               <dd>2030</dd>
             </div>
             <div class="fact-item">
-              <dt>Area of Interest</dt>
-              <dd>Exploring and learning about Bioinformatics</dd>
+              <dt><span class="fact-kanji">探求</span> Area of Interest</dt>
+              <dd>Bioinformatics &middot; AI &amp; Machine Learning foundations</dd>
             </div>
           </dl>
         </div>
@@ -204,15 +388,18 @@
     </section>
 
     <!-- =========================================================
-         2. Skills Section (Empty Placeholders)
+         2. Skills Section (弐 · Ledger of Skills)
          ========================================================= -->
     <section id="skills" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">02 &middot; Toolkit</span>
-          <h2 class="section-title">Skills</h2>
+          <div class="section-badge">
+            <span class="kanji-seal">弐</span>
+            <span class="section-kicker">Section 02 &middot; Toolkit</span>
+          </div>
+          <h2 class="section-title">Ledger of Skills</h2>
           <p class="section-description">
-            Technical skills, tools, and areas of study will be added here as I progress.
+            Technical skills, tools, and areas of study will be inscribed here as I progress.
           </p>
         </div>
 
@@ -222,11 +409,12 @@
         -->
         <div class="skills-grid">
           <article class="card placeholder-card reveal">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <div class="placeholder-head">
               <span class="leaf-bullet" aria-hidden="true"></span>
               <h3>Programming Languages</h3>
             </div>
-            <p class="placeholder-note">Placeholder &mdash; skills will be added here later.</p>
+            <p class="placeholder-note">Placeholder &mdash; skills will be inscribed here later.</p>
             <ul class="placeholder-slots" aria-label="Empty programming skill slots">
               <li class="slot-pill">Skill placeholder</li>
               <li class="slot-pill">Skill placeholder</li>
@@ -235,11 +423,12 @@
           </article>
 
           <article class="card placeholder-card reveal">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <div class="placeholder-head">
               <span class="leaf-bullet" aria-hidden="true"></span>
               <h3>AI &amp; Machine Learning</h3>
             </div>
-            <p class="placeholder-note">Placeholder &mdash; skills will be added here later.</p>
+            <p class="placeholder-note">Placeholder &mdash; skills will be inscribed here later.</p>
             <ul class="placeholder-slots" aria-label="Empty AI and ML skill slots">
               <li class="slot-pill">Skill placeholder</li>
               <li class="slot-pill">Skill placeholder</li>
@@ -248,11 +437,12 @@
           </article>
 
           <article class="card placeholder-card reveal">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <div class="placeholder-head">
               <span class="leaf-bullet" aria-hidden="true"></span>
               <h3>Bioinformatics &amp; Tools</h3>
             </div>
-            <p class="placeholder-note">Placeholder &mdash; skills will be added here later.</p>
+            <p class="placeholder-note">Placeholder &mdash; skills will be inscribed here later.</p>
             <ul class="placeholder-slots" aria-label="Empty bioinformatics and tools skill slots">
               <li class="slot-pill">Skill placeholder</li>
               <li class="slot-pill">Skill placeholder</li>
@@ -264,15 +454,18 @@
     </section>
 
     <!-- =========================================================
-         3. S&AI Open Source Contributions Section (Empty Placeholders)
+         3. S&AI Open Source Contributions (参 · Chronicles)
          ========================================================= -->
     <section id="open-source" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">03 &middot; Community</span>
-          <h2 class="section-title">S&amp;AI Open Source Contributions</h2>
+          <div class="section-badge">
+            <span class="kanji-seal">参</span>
+            <span class="section-kicker">Section 03 &middot; Community</span>
+          </div>
+          <h2 class="section-title">S&amp;AI Open Source Chronicles</h2>
           <p class="section-description">
-            Open-source repositories, pull requests, and community work will be documented here.
+            Open-source repositories, community collaborations, and pull requests will be documented here.
           </p>
         </div>
 
@@ -281,8 +474,9 @@
         -->
         <div class="oss-list">
           <article class="card placeholder-card oss-card reveal">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <div class="oss-meta">
-              <span class="placeholder-badge">Upcoming</span>
+              <span class="placeholder-badge">Upcoming Record</span>
               <span class="oss-date">Future Update</span>
             </div>
             <h3>Contribution Title Placeholder</h3>
@@ -292,8 +486,9 @@
           </article>
 
           <article class="card placeholder-card oss-card reveal">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <div class="oss-meta">
-              <span class="placeholder-badge">Upcoming</span>
+              <span class="placeholder-badge">Upcoming Record</span>
               <span class="oss-date">Future Update</span>
             </div>
             <h3>Contribution Title Placeholder</h3>
@@ -306,15 +501,18 @@
     </section>
 
     <!-- =========================================================
-         4. Projects Section (Empty Placeholders)
+         4. Projects Section (四 · Works & Creations)
          ========================================================= -->
     <section id="projects" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">04 &middot; Work</span>
-          <h2 class="section-title">Projects</h2>
+          <div class="section-badge">
+            <span class="kanji-seal">四</span>
+            <span class="section-kicker">Section 04 &middot; Works</span>
+          </div>
+          <h2 class="section-title">Projects &amp; Creations</h2>
           <p class="section-description">
-            Personal and academic projects with descriptions and GitHub links will be added here.
+            Academic projects, experiments, and software builds will be showcased here with GitHub links.
           </p>
         </div>
 
@@ -323,12 +521,13 @@
         -->
         <div class="projects-grid">
           <article class="card placeholder-card project-card reveal">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <div class="project-top">
-              <span class="placeholder-badge">Project Placeholder</span>
+              <span class="placeholder-badge">Page 01</span>
             </div>
             <h3>Project Title 01</h3>
             <p class="placeholder-note">
-              A short description of the project, what it solves, and the tools used will go here.
+              A short description of the project, what problem it solves, and the tools used will go here.
             </p>
             <div class="project-footer">
               <span class="slot-pill">Tech Tag</span>
@@ -337,12 +536,13 @@
           </article>
 
           <article class="card placeholder-card project-card reveal">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <div class="project-top">
-              <span class="placeholder-badge">Project Placeholder</span>
+              <span class="placeholder-badge">Page 02</span>
             </div>
             <h3>Project Title 02</h3>
             <p class="placeholder-note">
-              A short description of the project, what it solves, and the tools used will go here.
+              A short description of the project, what problem it solves, and the tools used will go here.
             </p>
             <div class="project-footer">
               <span class="slot-pill">Tech Tag</span>
@@ -351,12 +551,13 @@
           </article>
 
           <article class="card placeholder-card project-card reveal">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <div class="project-top">
-              <span class="placeholder-badge">Project Placeholder</span>
+              <span class="placeholder-badge">Page 03</span>
             </div>
             <h3>Project Title 03</h3>
             <p class="placeholder-note">
-              A short description of the project, what it solves, and the tools used will go here.
+              A short description of the project, what problem it solves, and the tools used will go here.
             </p>
             <div class="project-footer">
               <span class="slot-pill">Tech Tag</span>
@@ -368,12 +569,15 @@
     </section>
 
     <!-- =========================================================
-         5. Education & Achievements Section
+         5. Education & Achievements Section (五 · Milestones)
          ========================================================= -->
     <section id="education-achievements" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">05 &middot; Milestones</span>
+          <div class="section-badge">
+            <span class="kanji-seal">五</span>
+            <span class="section-kicker">Section 05 &middot; Milestones</span>
+          </div>
           <h2 class="section-title">Education &amp; Achievements</h2>
         </div>
 
@@ -382,10 +586,11 @@
           <div class="dual-column reveal">
             <h3 class="subsection-title">
               <span class="leaf-bullet" aria-hidden="true"></span>
-              Education
+              Education &middot; 学歴
             </h3>
             <div class="stack">
               <article class="card edu-card">
+                <div class="book-binding-thread" aria-hidden="true"></div>
                 <span class="timeline-period">Expected 2030</span>
                 <h4>Computer Science (AI &amp; ML) &mdash; First Year Engineering</h4>
                 <p class="edu-place">Newton School of Technology, Pune</p>
@@ -393,10 +598,11 @@
 
               <!-- EDIT GUIDE: Add earlier schooling or coursework below -->
               <article class="card placeholder-card edu-card">
-                <span class="placeholder-badge">Placeholder</span>
-                <h4>Previous Education / Coursework</h4>
+                <div class="book-binding-thread" aria-hidden="true"></div>
+                <span class="placeholder-badge">Coursework Record</span>
+                <h4>Previous Education / Key Coursework</h4>
                 <p class="placeholder-note">
-                  Additional education details or relevant coursework can be added here later.
+                  Additional schooling milestones or core coursework will be recorded here.
                 </p>
               </article>
             </div>
@@ -406,23 +612,25 @@
           <div class="dual-column reveal">
             <h3 class="subsection-title">
               <span class="leaf-bullet" aria-hidden="true"></span>
-              Achievements
+              Achievements &middot; 功績
             </h3>
             <div class="stack">
               <!-- EDIT GUIDE: Replace placeholders below as you earn achievements -->
               <article class="card placeholder-card edu-card">
-                <span class="placeholder-badge">Placeholder</span>
-                <h4>Achievement Title 01</h4>
+                <div class="book-binding-thread" aria-hidden="true"></div>
+                <span class="placeholder-badge">Milestone Inscription</span>
+                <h4>Achievement Record 01</h4>
                 <p class="placeholder-note">
-                  Future achievements, awards, hackathons, or certifications will be added here.
+                  Future achievements, hackathons, awards, or certifications will be recorded here.
                 </p>
               </article>
 
               <article class="card placeholder-card edu-card">
-                <span class="placeholder-badge">Placeholder</span>
-                <h4>Achievement Title 02</h4>
+                <div class="book-binding-thread" aria-hidden="true"></div>
+                <span class="placeholder-badge">Milestone Inscription</span>
+                <h4>Achievement Record 02</h4>
                 <p class="placeholder-note">
-                  Future achievements, awards, hackathons, or certifications will be added here.
+                  Future achievements, hackathons, awards, or certifications will be recorded here.
                 </p>
               </article>
             </div>
@@ -432,27 +640,31 @@
     </section>
 
     <!-- =========================================================
-         6. Contact Section
+         6. Contact Section (六 · Correspondence & Ties)
          ========================================================= -->
     <section id="contact" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-kicker">06 &middot; Connect</span>
-          <h2 class="section-title">Contact</h2>
+          <div class="section-badge">
+            <span class="kanji-seal">六</span>
+            <span class="section-kicker">Section 06 &middot; Correspondence</span>
+          </div>
+          <h2 class="section-title">Contact &amp; Ties</h2>
           <p class="section-description">
-            Feel free to reach out via email or connect with me on GitHub and LinkedIn.
+            Like a letter carried by the summer breeze, feel free to reach out via email or connect on GitHub and LinkedIn.
           </p>
         </div>
 
         <div class="contact-grid">
           <a class="card contact-card reveal" href="mailto:aniruddhabongale@gmail.com">
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <span class="contact-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
                 <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.6" />
                 <path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </span>
-            <span class="contact-label">Email</span>
+            <span class="contact-label"><span class="contact-kanji">便箋</span> Email</span>
             <span class="contact-value">aniruddhabongale@gmail.com</span>
           </a>
 
@@ -462,6 +674,7 @@
             target="_blank"
             rel="noopener noreferrer"
           >
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <span class="contact-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
                 <path
@@ -472,7 +685,7 @@
                 />
               </svg>
             </span>
-            <span class="contact-label">GitHub</span>
+            <span class="contact-label"><span class="contact-kanji">帳面</span> GitHub</span>
             <span class="contact-value">github.com/aniruddha-bongale</span>
           </a>
 
@@ -482,6 +695,7 @@
             target="_blank"
             rel="noopener noreferrer"
           >
+            <div class="book-binding-thread" aria-hidden="true"></div>
             <span class="contact-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
                 <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.6" />
@@ -490,7 +704,7 @@
                 <path d="M12 16.5V10.5M12 12.5C12 11.2 13.1 10.5 14.2 10.5C15.5 10.5 16.5 11.4 16.5 13V16.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </span>
-            <span class="contact-label">LinkedIn</span>
+            <span class="contact-label"><span class="contact-kanji">縁組</span> LinkedIn</span>
             <span class="contact-value">linkedin.com/in/aniruddha-bongale-52740b429</span>
           </a>
         </div>
@@ -499,19 +713,59 @@
   </main>
 
   <!-- =========================================================
+       Interactive Nyanko-Sensei Companion Easter Egg
+       ========================================================= -->
+  <aside class="nyanko-companion" aria-label="Nyanko-Sensei Companion">
+    <div class="nyanko-bubble" id="nyanko-bubble" role="status" aria-live="polite">
+      <span class="bubble-tag">ニャンコ先生 &middot; Nyanko-Sensei</span>
+      <p id="nyanko-quote">「名前を返すように、一つずつ丁寧にコードを書くのだ。」</p>
+      <span class="bubble-sub" id="nyanko-sub">&ldquo;Like returning a name, write each line of code with care.&rdquo;</span>
+      <span class="bubble-hint">Click Nyanko to hear more &middot; クリックで次の言葉</span>
+    </div>
+
+    <button type="button" class="nyanko-btn" id="nyanko-btn" aria-label="Click Nyanko-Sensei for wisdom" title="Nyanko-Sensei's Tea Break">
+      <svg viewBox="0 0 64 64" width="56" height="56" fill="none" class="nyanko-icon-svg">
+        <!-- Nyanko Cat Face & Ears -->
+        <ellipse cx="32" cy="36" rx="26" ry="20" fill="#FCFAF2" stroke="#48443D" stroke-width="1.6" />
+        <!-- Ears -->
+        <polygon points="12,24 8,10 24,16" fill="#FCFAF2" stroke="#48443D" stroke-width="1.5" />
+        <polygon points="12,21 10,13 21,17" fill="#F0A697" />
+        <polygon points="40,16 56,10 52,24" fill="#525458" stroke="#48443D" stroke-width="1.5" />
+        <polygon points="42,17 53,13 50,21" fill="#F0A697" />
+        <!-- Calico patches on forehead -->
+        <path d="M26 18C30 16 36 17 38 22C32 23 28 21 26 18Z" fill="#525458" />
+        <path d="M38 18C44 19 48 24 49 28C44 29 39 26 38 18Z" fill="#D97736" />
+        <!-- Red cheek swirls -->
+        <path d="M12 36C14 34 18 36 16 40" stroke="#BD5338" stroke-width="2" stroke-linecap="round" fill="none" />
+        <path d="M52 36C50 34 46 36 48 40" stroke="#BD5338" stroke-width="2" stroke-linecap="round" fill="none" />
+        <!-- Eyes (peaceful curved nap) -->
+        <path d="M20 32C23 35 27 34 28 32" stroke="#48443D" stroke-width="2" stroke-linecap="round" fill="none" />
+        <path d="M36 32C37 34 41 35 44 32" stroke="#48443D" stroke-width="2" stroke-linecap="round" fill="none" />
+        <!-- Nose & Mouth -->
+        <ellipse cx="32" cy="35" rx="1.6" ry="1.2" fill="#BD5338" />
+        <path d="M32 36.5V38M32 38C30.5 39.5 28 39.5 27 38.5M32 38C33.5 39.5 36 39.5 37 38.5" stroke="#48443D" stroke-width="1.2" stroke-linecap="round" />
+        <!-- Collar & Bell -->
+        <path d="M18 48C26 52 38 52 46 48" stroke="#BD5338" stroke-width="3.5" stroke-linecap="round" />
+        <circle cx="32" cy="51" r="3.5" fill="#E6B84F" stroke="#9A7B31" stroke-width="1" />
+        <circle cx="32" cy="52" r="0.9" fill="#755E22" />
+      </svg>
+      <span class="nyanko-badge" aria-hidden="true">友</span>
+    </button>
+  </aside>
+
+  <!-- =========================================================
        Footer
        ========================================================= -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <span class="footer-leaf" aria-hidden="true">
-          <svg viewBox="0 0 20 20" fill="none" width="16" height="16">
-            <path d="M16 4C10 4 5 8 4 16C12 15 16 10 16 4Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.3" />
-          </svg>
-        </span>
-        <p>&copy; <span id="current-year">2026</span> Aniruddha Bongale</p>
+        <span class="footer-seal" aria-hidden="true">友人帳</span>
+        <p>&copy; <span id="current-year">2026</span> Aniruddha Bongale &middot; All quiet notes reserved.</p>
       </div>
-      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      <div class="footer-links">
+        <span class="footer-natsume-note">Inspired by the peaceful spirit of <em>Natsume's Book of Friends</em> (夏目友人帳)</span>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
     </div>
   </footer>
 
