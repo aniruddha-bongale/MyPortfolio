@@ -138,7 +138,7 @@ dl {
 }
 
 /* =========================================================
-   Ambient Floating Leaves, Paper Slips & Spirit Motes
+   Small Falling Leaves Animation & Ambient Atmosphere
    ========================================================= */
 .ambient-leaves {
   position: fixed;
@@ -148,33 +148,172 @@ dl {
   overflow: hidden;
 }
 
-.ambient-leaf {
+.falling-leaf {
   position: absolute;
-  width: 28px;
-  height: 28px;
+  top: -8%;
   color: var(--green-sage);
+  pointer-events: none;
+  will-change: transform, opacity;
 }
 
-.leaf-1 {
-  top: 16%;
-  right: 7%;
-  animation: gentleSway 11s ease-in-out infinite;
+/* Dispersed small leaves with varied speeds, delays, sizes & drift */
+.leaf-fall-1 {
+  left: 6%;
+  width: 17px;
+  height: 17px;
+  color: var(--green-sage);
+  animation: leafFall 13s linear infinite -3s;
 }
 
-.leaf-2 {
-  top: 48%;
-  left: 3%;
-  width: 22px;
-  height: 22px;
-  animation: gentleSway 14s ease-in-out infinite reverse;
+.leaf-fall-2 {
+  left: 17%;
+  width: 14px;
+  height: 14px;
+  color: #8ea58a;
+  animation: leafFallWide 16s linear infinite -8s;
 }
 
-.leaf-3 {
-  bottom: 18%;
-  right: 14%;
-  width: 22px;
-  height: 22px;
-  animation: gentleSway 12.5s ease-in-out infinite 1.5s;
+.leaf-fall-3 {
+  left: 28%;
+  width: 20px;
+  height: 20px;
+  color: var(--green-moss);
+  animation: leafFallSway 14s linear infinite -1s;
+}
+
+.leaf-fall-4 {
+  left: 39%;
+  width: 16px;
+  height: 16px;
+  color: #b0a38b;
+  animation: leafFall 18s linear infinite -12s;
+}
+
+.leaf-fall-5 {
+  left: 51%;
+  width: 18px;
+  height: 18px;
+  color: var(--green-sage);
+  animation: leafFallWide 15s linear infinite -5s;
+}
+
+.leaf-fall-6 {
+  left: 63%;
+  width: 15px;
+  height: 15px;
+  color: #799477;
+  animation: leafFallSway 17s linear infinite -10s;
+}
+
+.leaf-fall-7 {
+  left: 74%;
+  width: 19px;
+  height: 19px;
+  color: var(--green-moss);
+  animation: leafFall 14.5s linear infinite -7s;
+}
+
+.leaf-fall-8 {
+  left: 83%;
+  width: 14px;
+  height: 14px;
+  color: #8fa58c;
+  animation: leafFallWide 19s linear infinite -14s;
+}
+
+.leaf-fall-9 {
+  left: 92%;
+  width: 18px;
+  height: 18px;
+  color: #b8ab92;
+  animation: leafFallSway 16.5s linear infinite -2s;
+}
+
+.leaf-fall-10 {
+  left: 97%;
+  width: 15px;
+  height: 15px;
+  color: var(--green-sage);
+  animation: leafFall 15s linear infinite -9s;
+}
+
+/* Falling Leaf Keyframes with Natural 3D Flutter and Gentle Drift */
+@keyframes leafFall {
+  0% {
+    top: -8%;
+    transform: translateX(0) rotate(0deg) rotateY(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.8;
+  }
+  30% {
+    transform: translateX(24px) rotate(60deg) rotateY(70deg);
+  }
+  60% {
+    transform: translateX(-18px) rotate(160deg) rotateY(180deg);
+  }
+  85% {
+    opacity: 0.75;
+  }
+  100% {
+    top: 106%;
+    transform: translateX(16px) rotate(290deg) rotateY(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes leafFallWide {
+  0% {
+    top: -8%;
+    transform: translateX(0) rotate(0deg) rotateY(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  35% {
+    transform: translateX(-28px) rotate(-55deg) rotateY(60deg);
+  }
+  70% {
+    transform: translateX(32px) rotate(140deg) rotateY(200deg);
+  }
+  88% {
+    opacity: 0.7;
+  }
+  100% {
+    top: 106%;
+    transform: translateX(-12px) rotate(260deg) rotateY(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes leafFallSway {
+  0% {
+    top: -8%;
+    transform: translateX(0) rotate(0deg) rotateY(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  25% {
+    transform: translateX(18px) rotate(45deg) rotateY(50deg);
+  }
+  50% {
+    transform: translateX(-22px) rotate(115deg) rotateY(160deg);
+  }
+  75% {
+    transform: translateX(20px) rotate(210deg) rotateY(240deg);
+  }
+  90% {
+    opacity: 0.7;
+  }
+  100% {
+    top: 106%;
+    transform: translateX(-8px) rotate(320deg) rotateY(360deg);
+    opacity: 0;
+  }
 }
 
 /* Floating Washi Paper Slip */
@@ -1344,6 +1483,7 @@ dl {
   }
 
   .ambient-leaf,
+  .falling-leaf,
   .ambient-slip,
   .ambient-mote,
   .nyanko-btn {
