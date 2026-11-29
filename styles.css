@@ -1,6 +1,7 @@
 /* =========================================================
    Natsume's Book of Friends Inspired Portfolio Theme
    Colours: Washi Cream, Bamboo & Cedar Green, Cinnabar Red Seal
+   Clean English Typography (Lora & Plus Jakarta Sans)
    ========================================================= */
 
 :root {
@@ -34,7 +35,6 @@
 
   /* Typography */
   --font-serif: "Lora", Georgia, "Times New Roman", serif;
-  --font-kanji: "Noto Serif JP", "Lora", serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
   /* Layout */
@@ -138,7 +138,7 @@ dl {
 }
 
 /* =========================================================
-   Ambient Floating Spirits, Leaves & Paper Slips
+   Ambient Floating Leaves, Paper Slips & Spirit Motes
    ========================================================= */
 .ambient-leaves {
   position: fixed;
@@ -177,13 +177,13 @@ dl {
   animation: gentleSway 12.5s ease-in-out infinite 1.5s;
 }
 
-/* Floating Washi Paper Slip (Name returning motif) */
+/* Floating Washi Paper Slip */
 .ambient-slip {
   position: absolute;
-  width: 20px;
-  height: 38px;
-  background: rgba(253, 251, 247, 0.65);
-  border: 1px solid rgba(223, 213, 194, 0.7);
+  width: 18px;
+  height: 36px;
+  background: rgba(253, 251, 247, 0.7);
+  border: 1px solid rgba(223, 213, 194, 0.75);
   border-radius: 2px;
   box-shadow: 0 4px 10px rgba(189, 83, 56, 0.08);
   display: flex;
@@ -191,11 +191,11 @@ dl {
   justify-content: center;
 }
 
-.slip-text {
-  font-family: var(--font-kanji);
-  font-size: 0.75rem;
-  color: rgba(189, 83, 56, 0.6);
-  writing-mode: vertical-rl;
+.slip-line {
+  width: 1.5px;
+  height: 18px;
+  background-color: rgba(189, 83, 56, 0.5);
+  border-radius: 1px;
 }
 
 .slip-1 {
@@ -335,15 +335,15 @@ dl {
 }
 
 .brand-seal {
-  font-family: var(--font-kanji);
   font-size: 0.72rem;
   font-weight: 600;
+  text-transform: uppercase;
   color: var(--seal-cinnabar);
   background-color: var(--seal-cinnabar-soft);
-  padding: 1px 7px;
+  padding: 2px 8px;
   border-radius: 4px;
   border: 1px solid rgba(189, 83, 56, 0.3);
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
 }
 
 .nav-links {
@@ -365,9 +365,9 @@ dl {
   transition: color var(--transition-ease), background-color var(--transition-ease);
 }
 
-.nav-kanji {
-  font-family: var(--font-kanji);
-  font-size: 0.78rem;
+.nav-num {
+  font-size: 0.76rem;
+  font-weight: 600;
   color: var(--seal-cinnabar);
   opacity: 0.85;
 }
@@ -384,7 +384,7 @@ dl {
   color: var(--bg-card);
 }
 
-.nav-links a.nav-cta .nav-kanji {
+.nav-links a.nav-cta .nav-num {
   color: #ffd6cd;
 }
 
@@ -451,14 +451,13 @@ dl {
 }
 
 .eyebrow-seal {
-  font-family: var(--font-kanji);
   font-size: 0.74rem;
   font-weight: 600;
   color: #fff;
   background-color: var(--seal-cinnabar);
-  padding: 2px 8px;
+  padding: 2px 10px;
   border-radius: 999px;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   box-shadow: 0 1px 4px rgba(189, 83, 56, 0.3);
 }
 
@@ -490,35 +489,25 @@ dl {
 .natsume-quote-pill {
   display: inline-flex;
   align-items: center;
-  flex-wrap: wrap;
   gap: 6px;
   padding: 8px 16px;
   margin-bottom: 28px;
   background: rgba(244, 239, 228, 0.7);
   border-left: 3px solid var(--seal-cinnabar);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   color: var(--ink-secondary);
 }
 
 .quote-symbol {
   color: var(--seal-cinnabar);
-  font-weight: bold;
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
 }
 
-.quote-japanese {
-  font-family: var(--font-kanji);
-  color: var(--green-deep);
-  font-weight: 500;
-}
-
-.quote-sep {
-  color: var(--ink-muted);
-}
-
-.quote-english {
+.quote-text {
   font-style: italic;
-  color: var(--ink-muted);
+  color: var(--ink-secondary);
 }
 
 .hero-actions {
@@ -625,17 +614,16 @@ dl {
   margin-bottom: 8px;
 }
 
-.kanji-seal {
+.num-badge {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 22px;
+  width: 26px;
   height: 22px;
   border-radius: 4px;
   background-color: var(--seal-cinnabar);
   color: #fff;
-  font-family: var(--font-kanji);
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 600;
   box-shadow: 0 1px 3px rgba(189, 83, 56, 0.3);
 }
@@ -664,7 +652,7 @@ dl {
   max-width: 62ch;
 }
 
-/* Cards with Traditional Watoji Bookbinding Accent */
+/* Cards with Stitched Binding Accent */
 .card {
   position: relative;
   background-color: var(--bg-card);
@@ -683,7 +671,7 @@ dl {
   border-color: rgba(189, 83, 56, 0.35);
 }
 
-/* Watoji Japanese Thread Binding Visual Accent */
+/* Stitched thread binding detail down the left edge */
 .book-binding-thread {
   position: absolute;
   top: 0;
@@ -777,18 +765,15 @@ dl {
   border: 1px solid rgba(223, 213, 194, 0.65);
 }
 
-.hanko-seal {
+.seal-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 4px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
   background-color: var(--seal-cinnabar);
   color: #fff;
-  font-family: var(--font-kanji);
-  font-size: 1rem;
-  font-weight: 600;
   flex-shrink: 0;
   box-shadow: 0 2px 6px rgba(189, 83, 56, 0.3);
 }
@@ -817,21 +802,12 @@ dl {
 }
 
 .fact-item dt {
-  display: flex;
-  align-items: center;
-  gap: 6px;
   font-size: 0.78rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--green-moss);
   margin-bottom: 2px;
-}
-
-.fact-kanji {
-  font-family: var(--font-kanji);
-  font-size: 0.75rem;
-  color: var(--seal-cinnabar);
 }
 
 .fact-item dd {
@@ -1021,20 +997,11 @@ dl {
 }
 
 .contact-label {
-  display: flex;
-  align-items: center;
-  gap: 6px;
   font-size: 0.8rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--green-moss);
-}
-
-.contact-kanji {
-  font-family: var(--font-kanji);
-  font-size: 0.75rem;
-  color: var(--seal-cinnabar);
 }
 
 .contact-value {
@@ -1099,9 +1066,7 @@ dl {
   border-radius: 50%;
   background-color: var(--seal-cinnabar);
   color: #fff;
-  font-family: var(--font-kanji);
-  font-size: 0.7rem;
-  font-weight: bold;
+  font-size: 0.75rem;
   border: 1.5px solid #fff;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
 }
@@ -1145,28 +1110,19 @@ dl {
 
 .bubble-tag {
   display: inline-block;
-  font-family: var(--font-kanji);
   font-size: 0.74rem;
   font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
   color: var(--seal-cinnabar);
   margin-bottom: 6px;
 }
 
 .nyanko-bubble p {
-  font-family: var(--font-kanji);
-  font-size: 0.95rem;
-  font-weight: 500;
+  font-size: 0.92rem;
+  font-style: italic;
   color: var(--ink-primary);
   line-height: 1.5;
-  margin-bottom: 4px;
-}
-
-.bubble-sub {
-  display: block;
-  font-size: 0.82rem;
-  font-style: italic;
-  color: var(--ink-muted);
-  line-height: 1.4;
   margin-bottom: 8px;
 }
 
@@ -1215,14 +1171,15 @@ dl {
 }
 
 .footer-seal {
-  font-family: var(--font-kanji);
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 600;
+  text-transform: uppercase;
   color: var(--seal-cinnabar);
   background: var(--seal-cinnabar-soft);
   padding: 2px 8px;
   border-radius: 4px;
   border: 1px solid rgba(189, 83, 56, 0.25);
+  letter-spacing: 0.05em;
 }
 
 .footer-links {
