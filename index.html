@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Aniruddha Bongale — First Year Computer Science (AI &amp; ML) student at Newton School of Technology, Pune, exploring Bioinformatics." />
+  <title>Aniruddha Bongale — Portfolio</title>
+
+  <!-- Google Fonts: Readable serif for headings + clean sans-serif for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle drifting leaf motes in background (purely decorative) -->
+  <div class="ambient-leaves" aria-hidden="true">
+    <svg class="ambient-leaf leaf-1" viewBox="0 0 32 32" fill="none">
+      <path d="M26 6C16 6 8 13 7 25C19 24 26 16 26 6Z" fill="currentColor" opacity="0.22" />
+      <path d="M7 25C12 19 18 13 26 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.35" />
+    </svg>
+    <svg class="ambient-leaf leaf-2" viewBox="0 0 32 32" fill="none">
+      <path d="M25 7C15 8 8 15 8 26C19 25 26 17 25 7Z" fill="currentColor" opacity="0.16" />
+      <path d="M8 26C13 20 18 14 25 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.28" />
+    </svg>
+    <svg class="ambient-leaf leaf-3" viewBox="0 0 32 32" fill="none">
+      <path d="M24 8C15 9 9 15 9 25C18 24 25 17 24 8Z" fill="currentColor" opacity="0.18" />
+    </svg>
+  </div>
+
+  <!-- =========================================================
+       Navigation Bar
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#top" class="brand" aria-label="Aniruddha Bongale Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+            <path d="M19 5C11.5 5 6 10 5 19C14 18 19 12.5 19 5Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            <path d="M5 19C9.5 14 14 9.5 19 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-name">Aniruddha Bongale</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-links" id="primary-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#open-source">Open Source</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education-achievements">Education &amp; Achievements</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         Hero Section
+         ========================================================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Computer Science (AI &amp; ML) &middot; Class of 2030
+          </p>
+          <h1 id="hero-title" class="hero-title">
+            Hello, I&rsquo;m Aniruddha Bongale.
+          </h1>
+          <p class="hero-subtitle">
+            First-year Engineering student at Newton School of Technology, Pune,
+            learning the foundations of Computer Science, AI &amp; ML, and
+            exploring Bioinformatics.
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">About Me</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <!-- Subtle botanical & forest glade emblem (inspired by peaceful woodland scenery) -->
+        <div class="hero-illustration reveal" aria-hidden="true">
+          <div class="glade-frame">
+            <svg class="glade-svg" viewBox="0 0 360 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Soft sunlit sky circle -->
+              <circle cx="180" cy="145" r="118" fill="#EFE9DC" />
+              <circle cx="222" cy="96" r="28" fill="#FAF5E8" />
+
+              <!-- Distant misty forest hills -->
+              <path d="M52 204C94 176 138 178 182 194C222 208 266 176 312 196L312 252L52 252Z" fill="#CEDBC9" />
+              <path d="M46 220C104 196 154 206 208 218C254 228 286 208 318 216L318 264L46 264Z" fill="#A9BFA2" />
+              <path d="M42 238C112 222 174 234 238 232C276 230 300 226 320 232L320 278L42 278Z" fill="#7D9878" />
+
+              <!-- Gentle tree trunks & canopy silhouettes -->
+              <g opacity="0.85">
+                <path d="M108 236V160" stroke="#6E5D4B" stroke-width="4" stroke-linecap="round" />
+                <ellipse cx="108" cy="146" rx="24" ry="30" fill="#6D8868" />
+                <ellipse cx="94" cy="158" rx="16" ry="20" fill="#829D7C" />
+
+                <path d="M254 236V170" stroke="#6E5D4B" stroke-width="3.5" stroke-linecap="round" />
+                <ellipse cx="254" cy="156" rx="21" ry="26" fill="#6D8868" />
+                <ellipse cx="268" cy="166" rx="14" ry="18" fill="#829D7C" />
+              </g>
+
+              <!-- Delicate overhanging branch with leaves -->
+              <path d="M54 96C98 106 138 102 174 84" stroke="#7A6855" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M92 100C88 86 98 76 110 78C108 90 102 98 92 100Z" fill="#7C9879" />
+              <path d="M126 98C128 84 140 78 150 84C144 94 136 99 126 98Z" fill="#5F7A61" />
+              <path d="M158 90C164 78 175 76 184 82C176 90 168 93 158 90Z" fill="#92AC8D" />
+
+              <!-- Subtle open notebook / journal motif resting in nature -->
+              <g transform="translate(132, 206)">
+                <rect x="0" y="6" width="96" height="58" rx="6" fill="#FAF6EC" stroke="#B7A992" stroke-width="1.5" />
+                <line x1="48" y1="8" x2="48" y2="62" stroke="#D8CEBA" stroke-width="1.5" />
+                <line x1="12" y1="22" x2="38" y2="22" stroke="#C6B9A3" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="12" y1="32" x2="34" y2="32" stroke="#C6B9A3" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="12" y1="42" x2="36" y2="42" stroke="#C6B9A3" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="58" y1="22" x2="84" y2="22" stroke="#C6B9A3" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="58" y1="32" x2="78" y2="32" stroke="#C6B9A3" stroke-width="1.5" stroke-linecap="round" />
+                <!-- Small red seal accent on corner -->
+                <rect x="74" y="42" width="10" height="10" rx="2" fill="#B66852" opacity="0.82" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Layered forest horizon divider -->
+      <div class="forest-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,48 C240,84 480,14 720,46 C960,78 1200,22 1440,52 L1440,90 L0,90 Z" fill="#EFE9DC" fill-opacity="0.55" />
+          <path d="M0,64 C320,26 620,86 960,54 C1180,34 1320,58 1440,68 L1440,90 L0,90 Z" fill="#F9F6EF" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         1. About Me Section
+         ========================================================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 &middot; Introduction</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-story reveal">
+            <p>
+              I am <strong>Aniruddha Bongale</strong>, a First Year Engineering
+              student pursuing Computer Science (AI &amp; ML) at
+              <strong>Newton School of Technology, Pune</strong>, with an
+              expected graduation in <strong>2030</strong>.
+            </p>
+            <p>
+              I am currently building a strong foundation in programming and
+              artificial intelligence while exploring and learning about
+              <strong>Bioinformatics</strong> &mdash; looking forward to how
+              computational methods can help study biological systems.
+            </p>
+          </div>
+
+          <dl class="card about-facts reveal">
+            <div class="fact-item">
+              <dt>Name</dt>
+              <dd>Aniruddha Bongale</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Program</dt>
+              <dd>First Year Engineering &mdash; Computer Science (AI &amp; ML)</dd>
+            </div>
+            <div class="fact-item">
+              <dt>College</dt>
+              <dd>Newton School of Technology, Pune</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Expected Graduation</dt>
+              <dd>2030</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Area of Interest</dt>
+              <dd>Exploring and learning about Bioinformatics</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. Skills Section (Empty Placeholders)
+         ========================================================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 &middot; Toolkit</span>
+          <h2 class="section-title">Skills</h2>
+          <p class="section-description">
+            Technical skills, tools, and areas of study will be added here as I progress.
+          </p>
+        </div>
+
+        <!--
+          EDIT GUIDE: Replace each placeholder card below with your skills.
+          Example item markup: <li class="skill-tag">Python</li>
+        -->
+        <div class="skills-grid">
+          <article class="card placeholder-card reveal">
+            <div class="placeholder-head">
+              <span class="leaf-bullet" aria-hidden="true"></span>
+              <h3>Programming Languages</h3>
+            </div>
+            <p class="placeholder-note">Placeholder &mdash; skills will be added here later.</p>
+            <ul class="placeholder-slots" aria-label="Empty programming skill slots">
+              <li class="slot-pill">Skill placeholder</li>
+              <li class="slot-pill">Skill placeholder</li>
+              <li class="slot-pill">Skill placeholder</li>
+            </ul>
+          </article>
+
+          <article class="card placeholder-card reveal">
+            <div class="placeholder-head">
+              <span class="leaf-bullet" aria-hidden="true"></span>
+              <h3>AI &amp; Machine Learning</h3>
+            </div>
+            <p class="placeholder-note">Placeholder &mdash; skills will be added here later.</p>
+            <ul class="placeholder-slots" aria-label="Empty AI and ML skill slots">
+              <li class="slot-pill">Skill placeholder</li>
+              <li class="slot-pill">Skill placeholder</li>
+              <li class="slot-pill">Skill placeholder</li>
+            </ul>
+          </article>
+
+          <article class="card placeholder-card reveal">
+            <div class="placeholder-head">
+              <span class="leaf-bullet" aria-hidden="true"></span>
+              <h3>Bioinformatics &amp; Tools</h3>
+            </div>
+            <p class="placeholder-note">Placeholder &mdash; skills will be added here later.</p>
+            <ul class="placeholder-slots" aria-label="Empty bioinformatics and tools skill slots">
+              <li class="slot-pill">Skill placeholder</li>
+              <li class="slot-pill">Skill placeholder</li>
+              <li class="slot-pill">Skill placeholder</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. S&AI Open Source Contributions Section (Empty Placeholders)
+         ========================================================= -->
+    <section id="open-source" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 &middot; Community</span>
+          <h2 class="section-title">S&amp;AI Open Source Contributions</h2>
+          <p class="section-description">
+            Open-source repositories, pull requests, and community work will be documented here.
+          </p>
+        </div>
+
+        <!--
+          EDIT GUIDE: Add your S&AI open-source contribution entries inside .oss-list below.
+        -->
+        <div class="oss-list">
+          <article class="card placeholder-card oss-card reveal">
+            <div class="oss-meta">
+              <span class="placeholder-badge">Upcoming</span>
+              <span class="oss-date">Future Update</span>
+            </div>
+            <h3>Contribution Title Placeholder</h3>
+            <p class="placeholder-note">
+              Repository name, contribution summary, and pull request link will be added here later.
+            </p>
+          </article>
+
+          <article class="card placeholder-card oss-card reveal">
+            <div class="oss-meta">
+              <span class="placeholder-badge">Upcoming</span>
+              <span class="oss-date">Future Update</span>
+            </div>
+            <h3>Contribution Title Placeholder</h3>
+            <p class="placeholder-note">
+              Repository name, contribution summary, and pull request link will be added here later.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. Projects Section (Empty Placeholders)
+         ========================================================= -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 &middot; Work</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-description">
+            Personal and academic projects with descriptions and GitHub links will be added here.
+          </p>
+        </div>
+
+        <!--
+          EDIT GUIDE: Update each project card with title, description, tags, and GitHub URL.
+        -->
+        <div class="projects-grid">
+          <article class="card placeholder-card project-card reveal">
+            <div class="project-top">
+              <span class="placeholder-badge">Project Placeholder</span>
+            </div>
+            <h3>Project Title 01</h3>
+            <p class="placeholder-note">
+              A short description of the project, what it solves, and the tools used will go here.
+            </p>
+            <div class="project-footer">
+              <span class="slot-pill">Tech Tag</span>
+              <span class="project-link-placeholder">GitHub Link &rarr;</span>
+            </div>
+          </article>
+
+          <article class="card placeholder-card project-card reveal">
+            <div class="project-top">
+              <span class="placeholder-badge">Project Placeholder</span>
+            </div>
+            <h3>Project Title 02</h3>
+            <p class="placeholder-note">
+              A short description of the project, what it solves, and the tools used will go here.
+            </p>
+            <div class="project-footer">
+              <span class="slot-pill">Tech Tag</span>
+              <span class="project-link-placeholder">GitHub Link &rarr;</span>
+            </div>
+          </article>
+
+          <article class="card placeholder-card project-card reveal">
+            <div class="project-top">
+              <span class="placeholder-badge">Project Placeholder</span>
+            </div>
+            <h3>Project Title 03</h3>
+            <p class="placeholder-note">
+              A short description of the project, what it solves, and the tools used will go here.
+            </p>
+            <div class="project-footer">
+              <span class="slot-pill">Tech Tag</span>
+              <span class="project-link-placeholder">GitHub Link &rarr;</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. Education & Achievements Section
+         ========================================================= -->
+    <section id="education-achievements" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 &middot; Milestones</span>
+          <h2 class="section-title">Education &amp; Achievements</h2>
+        </div>
+
+        <div class="dual-grid">
+          <!-- Separate Area: Education -->
+          <div class="dual-column reveal">
+            <h3 class="subsection-title">
+              <span class="leaf-bullet" aria-hidden="true"></span>
+              Education
+            </h3>
+            <div class="stack">
+              <article class="card edu-card">
+                <span class="timeline-period">Expected 2030</span>
+                <h4>Computer Science (AI &amp; ML) &mdash; First Year Engineering</h4>
+                <p class="edu-place">Newton School of Technology, Pune</p>
+              </article>
+
+              <!-- EDIT GUIDE: Add earlier schooling or coursework below -->
+              <article class="card placeholder-card edu-card">
+                <span class="placeholder-badge">Placeholder</span>
+                <h4>Previous Education / Coursework</h4>
+                <p class="placeholder-note">
+                  Additional education details or relevant coursework can be added here later.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Separate Area: Achievements -->
+          <div class="dual-column reveal">
+            <h3 class="subsection-title">
+              <span class="leaf-bullet" aria-hidden="true"></span>
+              Achievements
+            </h3>
+            <div class="stack">
+              <!-- EDIT GUIDE: Replace placeholders below as you earn achievements -->
+              <article class="card placeholder-card edu-card">
+                <span class="placeholder-badge">Placeholder</span>
+                <h4>Achievement Title 01</h4>
+                <p class="placeholder-note">
+                  Future achievements, awards, hackathons, or certifications will be added here.
+                </p>
+              </article>
+
+              <article class="card placeholder-card edu-card">
+                <span class="placeholder-badge">Placeholder</span>
+                <h4>Achievement Title 02</h4>
+                <p class="placeholder-note">
+                  Future achievements, awards, hackathons, or certifications will be added here.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. Contact Section
+         ========================================================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">06 &middot; Connect</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-description">
+            Feel free to reach out via email or connect with me on GitHub and LinkedIn.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <a class="card contact-card reveal" href="mailto:aniruddhabongale@gmail.com">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
+                <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.6" />
+                <path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">aniruddhabongale@gmail.com</span>
+          </a>
+
+          <a
+            class="card contact-card reveal"
+            href="https://github.com/aniruddha-bongale"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
+                <path
+                  d="M12 2.5C6.75 2.5 2.5 6.75 2.5 12C2.5 16.2 5.22 19.75 9 21C9.48 21.08 9.65 20.8 9.65 20.55V18.8C7 19.38 6.45 17.68 6.45 17.68C6.02 16.58 5.4 16.28 5.4 16.28C4.54 15.7 5.46 15.72 5.46 15.72C6.4 15.78 6.9 16.68 6.9 16.68C7.75 18.12 9.12 17.7 9.68 17.46C9.76 16.85 10.02 16.43 10.3 16.2C8.18 15.96 5.96 15.14 5.96 11.48C5.96 10.44 6.34 9.58 6.94 8.92C6.84 8.68 6.52 7.7 7.04 6.38C7.04 6.38 7.84 6.12 9.66 7.36C10.42 7.15 11.22 7.04 12.02 7.04C12.82 7.04 13.62 7.15 14.38 7.36C16.2 6.12 17 6.38 17 6.38C17.52 7.7 17.2 8.68 17.1 8.92C17.7 9.58 18.08 10.44 18.08 11.48C18.08 15.15 15.85 15.96 13.73 16.19C14.08 16.49 14.39 17.07 14.39 17.98V20.55C14.39 20.8 14.56 21.09 15.05 21C18.8 19.75 21.5 16.2 21.5 12C21.5 6.75 17.25 2.5 12 2.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/aniruddha-bongale</span>
+          </a>
+
+          <a
+            class="card contact-card reveal"
+            href="https://www.linkedin.com/in/aniruddha-bongale-52740b429/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
+                <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.6" />
+                <path d="M8 10.5V16.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                <circle cx="8" cy="7.5" r="1" fill="currentColor" />
+                <path d="M12 16.5V10.5M12 12.5C12 11.2 13.1 10.5 14.2 10.5C15.5 10.5 16.5 11.4 16.5 13V16.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/aniruddha-bongale-52740b429</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       Footer
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-leaf" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none" width="16" height="16">
+            <path d="M16 4C10 4 5 8 4 16C12 15 16 10 16 4Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.3" />
+          </svg>
+        </span>
+        <p>&copy; <span id="current-year">2026</span> Aniruddha Bongale</p>
+      </div>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
