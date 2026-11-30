@@ -993,6 +993,22 @@ dl {
   color: var(--ink-muted);
 }
 
+.skill-note {
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+}
+
+.skill-pill {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(116, 142, 114, 0.35);
+  background-color: var(--green-mist);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--green-deep);
+}
+
 /* =========================================================
    3. S&AI Open Source Contributions
    ========================================================= */
