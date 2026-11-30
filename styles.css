@@ -998,8 +998,19 @@ dl {
    ========================================================= */
 .oss-list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1.25fr 1fr;
   gap: 22px;
+}
+
+.oss-featured {
+  background-color: var(--bg-card);
+  border: 1px solid rgba(189, 83, 56, 0.28);
+}
+
+.oss-badge-highlight {
+  background-color: #f7ecd9;
+  color: #9c6c21;
+  border: 1px solid rgba(198, 147, 58, 0.4);
 }
 
 .oss-meta {
@@ -1007,7 +1018,7 @@ dl {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .oss-meta .placeholder-badge {
@@ -1017,6 +1028,32 @@ dl {
 .oss-date {
   font-size: 0.82rem;
   color: var(--ink-muted);
+}
+
+.oss-description {
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.oss-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.oss-actions .btn {
+  padding: 8px 18px;
+  font-size: 0.88rem;
+}
+
+.oss-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
 }
 
 /* =========================================================
@@ -1031,26 +1068,238 @@ dl {
 .project-card {
   display: flex;
   flex-direction: column;
+  transition: transform var(--transition-ease), box-shadow var(--transition-ease), border-color var(--transition-ease);
 }
 
-.project-card .placeholder-note {
+.project-badge {
+  background-color: var(--green-mist);
+  color: var(--green-deep);
+  border: 1px solid rgba(116, 142, 114, 0.25);
+}
+
+.project-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: var(--ink-primary);
+}
+
+.project-summary {
+  font-size: 0.93rem;
+  color: var(--ink-secondary);
+  line-height: 1.6;
   flex: 1;
+  margin-bottom: 16px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
 }
 
 .project-footer {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-top: 20px;
+  justify-content: flex-end;
   padding-top: 14px;
   border-top: 1px solid rgba(223, 213, 194, 0.7);
 }
 
-.project-link-placeholder {
-  font-size: 0.86rem;
+.project-live-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background-color: var(--green-moss);
+  color: #fff;
+  font-size: 0.88rem;
   font-weight: 500;
-  color: var(--ink-muted);
+  box-shadow: 0 2px 8px rgba(87, 113, 86, 0.2);
+  transition: transform var(--transition-ease), background-color var(--transition-ease), box-shadow var(--transition-ease);
+}
+
+.project-live-btn:hover {
+  background-color: var(--green-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(87, 113, 86, 0.3);
+}
+
+/* =========================================================
+   S&AI Open Source 10 Tasks Modal Popup
+   ========================================================= */
+.oss-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgba(35, 41, 33, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 260ms ease;
+}
+
+.oss-modal-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.oss-modal-container {
+  position: relative;
+  width: 100%;
+  max-width: 880px;
+  max-height: 86vh;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  box-shadow: 0 24px 60px rgba(29, 36, 26, 0.25);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transform: translateY(20px) scale(0.97);
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.oss-modal-backdrop.is-open .oss-modal-container {
+  transform: translateY(0) scale(1);
+}
+
+.oss-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 26px 30px 18px 40px;
+  border-bottom: 1px solid rgba(223, 213, 194, 0.8);
+  background-color: var(--bg-washi);
+}
+
+.modal-title-group h3 {
+  font-size: 1.35rem;
+  margin: 6px 0 4px;
+}
+
+.modal-subtitle {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.modal-close-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border-soft);
+  background-color: var(--bg-card);
+  color: var(--ink-secondary);
+  cursor: pointer;
+  transition: background-color var(--transition-ease), color var(--transition-ease), transform var(--transition-ease);
+}
+
+.modal-close-btn:hover {
+  background-color: var(--seal-cinnabar);
+  color: #fff;
+  transform: rotate(90deg);
+}
+
+.oss-tasks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding: 24px 30px 24px 40px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.oss-task-card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px;
+  background-color: rgba(251, 248, 241, 0.95);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  transition: transform var(--transition-ease), border-color var(--transition-ease), box-shadow var(--transition-ease);
+  cursor: pointer;
+}
+
+.oss-task-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--seal-cinnabar);
+  box-shadow: 0 6px 16px rgba(45, 54, 40, 0.08);
+}
+
+.task-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.task-id {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--seal-cinnabar);
+  background-color: var(--seal-cinnabar-soft);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.task-cat {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--green-deep);
+  background-color: var(--green-mist);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.oss-task-card h4 {
+  font-size: 1.02rem;
+  margin-bottom: 6px;
+}
+
+.oss-task-card p {
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+  line-height: 1.5;
+  flex: 1;
+  margin-bottom: 12px;
+}
+
+.task-link {
+  align-self: flex-start;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--green-moss);
+  transition: color var(--transition-ease);
+}
+
+.task-link:hover {
+  color: var(--seal-cinnabar);
+}
+
+.oss-modal-footer {
+  padding: 16px 30px;
+  border-top: 1px solid rgba(223, 213, 194, 0.8);
+  background-color: var(--bg-washi);
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Bell ripple feedback */
+.play-bell {
+  position: relative;
+  user-select: none;
 }
 
 /* =========================================================
@@ -1467,6 +1716,15 @@ dl {
 
   .nyanko-bubble {
     width: 250px;
+  }
+
+  .oss-tasks-grid {
+    grid-template-columns: 1fr;
+    padding: 18px 20px 18px 28px;
+  }
+
+  .oss-modal-header {
+    padding: 20px 20px 16px 28px;
   }
 }
 
